@@ -33,7 +33,8 @@ Base Ability data
 |------|------|-------------|
 | LightModifier | int | value that will be used for light side ability (e.g how much damage is applied, how much heal, how many stacks of thorns etc)|
 | DarkModifier | int | value that will be used for dark side ability (e.g how much damage is applied, how much heal, how many stacks of thorns etc)|
-| AbilityName | string | What the ability is called
+| AbilityNameLight | string | What the light side ability is called |
+| AbilityNameDark | string | What the dark side ability is called |
 | AbilityLightDesc | String | Description for the abilities light side |
 | AbilityDarkDesc | String | Description for the abilities dark side |
 
