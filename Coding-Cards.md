@@ -10,10 +10,31 @@
 
 Visually it would be nice to have cards that fan out, but initially it's probably best to have the cards show like Iris and the Giant. This means there will only be space for a limited number of cards, or perhaps they could be in a scroll view allowing you to swipe to view more cards if there were too many. Hopefully this will be the fastest and easiest to implement so we can get started on other things.
 
-When you select a card it could raise to the centre of the screen (see second slay the spire image). In this mode you can thoroughly inspect the card, flip it and choose to play it. When the card is hovered over (not selected) you should be able to flip it with a specific button press, but not see any details. On keyboard and mouse, clicking a card would give you the detailed view, hovering would give you the simple view, and clicking and dragging would allow you to play it without going through the detailed view.
+When you select a card it could raise to the centre of the screen (see second slay the spire image). In this mode you can thoroughly inspect the card, flip it and choose to play it. When the card is hovered over (not selected) you should be able to flip it with a specific button press and see any details once hovered for more than x seconds. On keyboard and mouse, clicking a card would give you the detailed view, hovering would give you the simple view, and clicking and dragging would allow you to play it without going through the detailed view.
 
 ## Card Data
 
 There needs to be a card database that can be queried top get any card in the game. Can be used to get every card, can be used to get a card by its ID, used to get all player cards (not the player's hand, all cards that the player could potentially have in their hand), all enemy cards, perhaps be able to get spells and units in sperate lists. This whole file will probably be a bunch of linq statements.
 
+A json file could have all of the card data. There could be a unity editor where you make new cards that are saved here and are loaded by the card database at the start of the game. There could be another json file that stores what cards are for players and what are for enemies by the card Id.
+Card data doesn't have to be side specific as the abilities themselves can decide what they are gonna do depending on side and the health and damage just flip flop.
 
+Any card data should be written as if the light side is up.
+
+| Data | type | Description |
+|------|------|-------------|
+| DamageHealth | Vector2 | (this should be in an extension class for unit cards as is not required on spells) x is damage for light, health for dark, y is health for light, damage for dark |
+| Abilities | List<Ability> | a list of all the special abilities on this card, the ability itself will house any specific data |
+| CardId | int | unique identifier for card |
+
+Base Ability data
+
+| Data | Type | Description |
+|------|------|-------------|
+| LightModifier | int | value that will be used for light side ability (e.g how much damage is applied, how much heal, how many stacks of thorns etc)|
+| DarkModifier | int | value that will be used for dark side ability (e.g how much damage is applied, how much heal, how many stacks of thorns etc)|
+| AbilityName | string | What the ability is called
+| AbilityLightDesc | String | Description for the abilities light side |
+| AbilityDarkDesc | String | Description for the abilities dark side |
+
+Base ability data should possibly contain a struct which it will use twice, once for light and once for dark.
