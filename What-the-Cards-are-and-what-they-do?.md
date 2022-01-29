@@ -17,6 +17,10 @@
 
 ## Ability's and their descriptions
 
-| Title | Light | Dark |
-|-------|-------|------|
-|Blood Pact | If Nothing to Hit Loses Health | Do damage as heal lose 1-1|
+| Title (Dark/Both) | Title (Light) | Dark | Light |
+|-------------------|---------------|-------|------|
+|Blood Pact | | If Nothing to Hit Loses Health | Do damage as heal lose 1-1|
+|Thorny Roses | | Deal damage equal x when attacked | heal king for x when attacked |
+|Summon | | On Summon something happens | On summon something happens|
+|Eye for an Eye | Enemies to Lovers | Choose an enemy and an ally to take x damage | Choose an ally and an enemy to gain x health |
+| Damage Resistance | Sensitive Skin | Unit takes half damage, damage resistance modifier reduces by 1 every turn | Unit takes double damage, sensitive skin modifier reduces by 1 every turn |
