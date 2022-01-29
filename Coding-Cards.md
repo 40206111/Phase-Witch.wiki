@@ -19,6 +19,7 @@ There needs to be a card database that can be queried top get any card in the ga
 A json file could have all of the card data. There could be a unity editor where you make new cards that are saved here and are loaded by the card database at the start of the game. There could be another json file that stores what cards are for players and what are for enemies by the card Id.
 Card data doesn't have to be side specific as the abilities themselves can decide what they are gonna do depending on side and the health and damage just flip flop.
 
+### Card base data
 Any card data should be written as if the light side is up.
 
 | Data | type | Description |
@@ -28,7 +29,7 @@ Any card data should be written as if the light side is up.
 | CardId | int | unique identifier for card |
 | CardSprite | Sprite | Sprite for the card |
 
-Ability data data
+### Ability data data
 
 | Data | Type | Description |
 |------|------|-------------|
@@ -40,7 +41,7 @@ Ability data data
 
 Base ability data should possibly contain a struct which it will use twice, once for light and once for dark.
 
-Ability data
+### Ability data
 | Data | Type | Description |
 |------|------|-------------|
 | AbilityType | AbilityData | The constant data of the ability |
