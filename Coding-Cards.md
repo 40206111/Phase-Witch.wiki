@@ -26,16 +26,24 @@ Any card data should be written as if the light side is up.
 | DamageHealth | Vector2 | (this should be in an extension class for unit cards as is not required on spells) x is damage for light, health for dark, y is health for light, damage for dark |
 | Abilities | List<Ability> | a list of all the special abilities on this card, the ability itself will house any specific data |
 | CardId | int | unique identifier for card |
+| CardSprite | Sprite | Sprite for the card |
 
-Base Ability data
+Ability data data
 
 | Data | Type | Description |
 |------|------|-------------|
-| LightModifier | int | value that will be used for light side ability (e.g how much damage is applied, how much heal, how many stacks of thorns etc)|
-| DarkModifier | int | value that will be used for dark side ability (e.g how much damage is applied, how much heal, how many stacks of thorns etc)|
 | AbilityNameLight | string | What the light side ability is called |
 | AbilityNameDark | string | What the dark side ability is called |
 | AbilityLightDesc | String | Description for the abilities light side |
 | AbilityDarkDesc | String | Description for the abilities dark side |
+| AbilitySprite | Sprite | Sprite used to show the ability on the card |
 
 Base ability data should possibly contain a struct which it will use twice, once for light and once for dark.
+
+Ability data
+| Data | Type | Description |
+|------|------|-------------|
+| AbilityType | AbilityData | The constant data of the ability |
+| LightModifier | int | value that will be used for light side ability (e.g how much damage is applied, how much heal, how many stacks of thorns etc)|
+| DarkModifier | int | value that will be used for dark side ability (e.g how much damage is applied, how much heal, how many stacks of thorns etc)|
+
